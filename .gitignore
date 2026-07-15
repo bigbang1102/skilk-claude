@@ -1,0 +1,23 @@
+# Secrets / auth
+.credentials.json
+mcp-needs-auth-cache.json
+
+# Session state, transcripts, caches — transient, not meant to be shared/versioned
+projects/
+sessions/
+session-env/
+shell-snapshots/
+history.jsonl
+cache/
+debug/
+downloads/
+paste-cache/
+file-history/
+ide/
+telemetry/
+backups/
+.last-cleanup
+.last-update-result.json
+
+# Vendored/regenerable plugin marketplace clones (not authored content)
+plugins/marketplaces/
